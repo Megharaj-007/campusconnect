@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Edit Profile</title>
+</head>
+
+<body>
+
+    <h1>Edit Profile</h1>
+
+    <input type="text" id="name" placeholder="Name"><br><br>
+
+    <input type="text" id="branch" placeholder="Branch"><br><br>
+
+    <input type="text" id="semester" placeholder="Semester"><br><br>
+
+    <input type="text" id="phone" placeholder="Phone"><br><br>
+
+    <textarea id="bio" placeholder="Bio"></textarea>
+
+    <br><br>
+    <hr>
+
+<h3>Upload Profile Picture</h3>
+
+<input
+    type="file"
+    id="profileImage"
+>
+
+<button onclick="uploadImage()">
+    Upload Image
+</button>
+
+<hr>
+    <button onclick="updateProfile()">Save Profile</button>
+
+    <script src="editProfile.js"></script>
+
+</body>
+
+</html>
